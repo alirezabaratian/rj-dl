@@ -14,7 +14,7 @@ Currently, this bot supports downloading:
 
 ### From Source
 
-- Install [Node.js](https://nodejs.org/en/download) and [MongoDB](https://www.mongodb.com/try/download/community) on your machine
+- Install [Node.js](https://nodejs.org/en/download) and [MongoDB v8.x](https://www.mongodb.com/try/download/community) on your machine
 - Clone the repository
 
 ```bash
